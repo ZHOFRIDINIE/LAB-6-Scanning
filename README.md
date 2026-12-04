@@ -244,7 +244,7 @@ Port 22 was associated with SSH, while port 80 was associated with HTTP. The fil
 ### Command
 
 ```bash
-nmap -p 1-1000 scanme.nmap.org
+nmap -v --stats-every 10s -p 1-1000 scanme.nmap.org
 ```
 
 ### Evidence
