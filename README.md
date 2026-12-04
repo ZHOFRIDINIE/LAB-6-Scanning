@@ -840,14 +840,23 @@ This vulnerability can allow remote code execution and potentially cause serious
 
 ---
 
+
 ### 3.4 What attack path can be built from this?
 
-```mermaid
-flowchart TD
-    A[Reconnaissance] --> B[Port Scanning]
-    B --> C[Service Enumeration]
-    C --> D[Vulnerability Identification]
-    D --> E[Potential System Compromise]
+```text
+        Reconnaissance
+              |
+              v
+         Port Scanning
+              |
+              v
+      Service Enumeration
+              |
+              v
+    Vulnerability Identification
+              |
+              v
+    Potential System Compromise
 ```
 
 An attacker could identify exposed services, investigate outdated software and potentially compromise the system if exploitable vulnerabilities are confirmed.
