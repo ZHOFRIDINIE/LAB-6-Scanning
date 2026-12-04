@@ -358,7 +358,7 @@ Several scanning modules were available, including TCP, SYN, ACK and XMAS scanne
 ### Commands
 
 ```text
-use auxiliary/scanner/portscan/syn
+use 6
 show options
 ```
 
@@ -383,7 +383,6 @@ set RHOSTS 127.0.0.1
 set PORTS 8000
 set THREADS 20
 show options
-run
 ```
 
 ### Evidence
