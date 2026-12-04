@@ -69,7 +69,7 @@ nmap --version
 
 ### Evidence
 
-![Figure 1](images/01-nmap-version.png)
+![Figure 1](01-nmap-version.png)
 
 *Figure 1: Verification of Nmap installation.*
 
